@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uploads
+uploads/*
+!uploads/.gitkeep
+
+# testing
+coverage/
+
+# logs
+*.log
+npm-debug.log*
+
+# opencode config
+.opencode/
+
+# artifacts
+nul

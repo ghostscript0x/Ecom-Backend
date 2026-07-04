@@ -1,0 +1,21 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": "..",
+  "testEnvironment": "node",
+  "testRegex": ".*(e2e|all)\\.spec\\.ts$",
+  "transformIgnorePatterns": ["node_modules/(?!(uuid)/)"],
+  "transform": {
+    "^.+\\.(t|j)s$": ["ts-jest", {
+      "tsconfig": {
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "target": "ES2022",
+        "strict": false,
+        "resolvePackageJsonExports": false,
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "esModuleInterop": true
+      }
+    }]
+  }
+}
